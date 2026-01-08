@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-TW"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dina咖啡｜“Today is Café Day. Slow down and enjoy.”</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#faf7f4;
+  color:#3b2f2f
+}
+header{
+  background:#4b2e2b;
+  color:#fff;
+  padding:20px;
+  position:sticky;
+  top:0
+}
+nav a{
+  color:#fff;
+  margin-left:20px;
+  font-weight:bold;
+  text-decoration:none
+}
+.hero{
+  background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+  color:#fff;
+  text-align:center;
+  padding:120px 20px
+}
+section{padding:60px 20px}
+.container{
+  max-width:1100px;
+  margin:auto
+}
+.tabs{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:30px
+}
+.tabs button{
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  background:#e0d4c8;
+  cursor:pointer
+}
+.tabs button.active{
+  background:#4b2e2b;
+  color:#fff
+}
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px
+}
+.product{
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 6px 15px rgba(0,0,0,.1);
+  position:relative
+}
+.product img{
+  width:100%;
+  height:180px;
+  object-fit:cover
+}
+.product-content{padding:18px}
+.badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:#e63946;
+  color:#fff;
+  padding:4px 8px;
+  border-radius:5px;
+  font-size:12px
+}
+.price{
+  color:#8b5a2b;
+  font-weight:bold
+}
+footer{
+  text-align:center;
+  padding:20px;
+  background:#4b2e2b;
+  color:#ddd
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <strong>Dina咖啡 Dina Café</strong>
+    <nav style="float:right">
+      <a href="#products">產品</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Dina咖啡</h1>
+  <p>“Today is Café Day. Slow down and enjoy.”</p>
+</div>
+
+<section id="products">
+  <div class="container">
+    <h2 style="text-align:center">產品介紹</h2>
+
+    <div class="tabs">
+      <button class="" onclick="show('coffee',this)">咖啡</button>
+      <button onclick="show('dessert',this)" class="active">甜點</button>
+    </div>
+
+    <!-- 咖啡 -->
+    <div id="coffee" class="products category" style="display: none;">
+      <div class="product">
+        <span class="badge">熱銷</span>
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/premium_photo-1674327105074-46dd8319164b.avif">
+        <div class="product-content">
+          <h4>拿鐵咖啡Caffè latte</h4>
+          <p>香醇順口</p>
+          <div class="price">NT$120</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/photo-1544681369-310c49478a6a.avif">
+        <div class="product-content">
+          <h4>精選美式咖啡  Americano</h4>
+          <p>清爽回甘</p>
+          <div class="price">NT$100</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <span class="badge">新品</span>
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/photo-1611872515743-b81d6c30605c.avif">
+        <div class="product-content">
+          <h4>焦糖瑪奇朵 Caramel Macchiato</h4>
+          <p>香甜層次</p>
+          <div class="price">NT$150</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/pexels-photo-34519661.jpeg">
+        <div class="product-content">
+          <h4>卡布奇諾 Cappuccino</h4>
+          <p>綿密奶泡</p>
+          <div class="price">NT$180</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/pexels-photo-26951872.jpeg">
+        <div class="product-content">
+          <h4>摩卡咖啡 Mocha</h4>
+          <p>巧克力風味</p>
+          <div class="price">NT$140</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 甜點 -->
+    <div id="dessert" class="products category" style="display: grid;">
+      <div class="product">
+        <span class="badge">熱銷</span>
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/pexels-photo-10390465.jpeg">
+        <div class="product-content">
+          <h4>經典起司蛋糕 Signature Cheesecake</h4>
+          <p>濃郁滑順</p>
+          <div class="price">NT$200</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/premium_photo-1672192166439-f20d9ec1dbbc.avif">
+        <div class="product-content">
+          <h4>草莓蛋糕 Strawberry Shortcake</h4>
+          <p>新鮮草莓製作的手工蛋糕，甜而不膩</p>
+          <div class="price">NT$210</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/pexels-photo-24247232.jpeg">
+        <div class="product-content">
+          <h4>巧克力蛋糕 Chocolate Cake</h4>
+          <p>70% 可可</p>
+          <div class="price">NT$220</div>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="Dina%E5%92%96%E5%95%A1%EF%BD%9C%E2%80%9CToday%20is%20Caf%C3%A9%20Day.%20Slow%20down%20and%20enjoy.%E2%80%9D_files/photo-1570145820259-b5b80c5c8bd6.avif">
+        <div class="product-content">
+          <h4>布朗尼 Brownie</h4>
+          <p>濃郁扎實</p>
+          <div class="price">NT$190</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Dina咖啡 Dina Café
+</footer>
+
+<script>
+function show(id, btn){
+  document.querySelectorAll('.category').forEach(c=>{
+    c.style.display = 'none';
+  });
+  document.getElementById(id).style.display = 'grid';
+
+  document.querySelectorAll('.tabs button').forEach(b=>{
+    b.classList.remove('active');
+  });
+  btn.classList.add('active');
+}
+</script>
+
+
+
+</body></html>
